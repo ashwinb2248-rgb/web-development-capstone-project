@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Foodie — discover restaurants and get delicious food delivered to your door.">
+  <title>Foodie | Food Delivered with Love</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/svg+xml" href="images/logo.svg">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="#home" aria-label="Foodie home"><img class="brand-logo" src="images/logo.svg" alt="" width="34" height="34"> foodie<span class="brand-dot">.</span></a>
+      <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Toggle navigation menu">
+      <label for="nav-toggle" class="hamburger" aria-hidden="true"><span></span></label>
+      <nav aria-label="Main navigation">
+        <ul class="nav-links">
+          <li><a href="#categories">Categories</a></li>
+          <li><a href="#menu">Menu</a></li>
+          <li><a href="#restaurants">Restaurants</a></li>
+          <li><a href="#offers">Offers</a></li>
+          <li><a href="#reviews">Reviews</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="nav-actions">
+        <a class="login-link" href="#contact">Log in</a>
+        <a class="btn btn-small" href="#contact">Sign up</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="home">
+      <div class="container hero-content">
+        <div class="hero-copy">
+          <span class="eyebrow"><span class="eyebrow-dot"></span> Fresh food, happy mood</span>
+          <h1>Delicious food,<br><span>delivered to you.</span></h1>
+          <p>Order from your favourite restaurants and enjoy fresh, tasty meals delivered right to your doorstep.</p>
+          <div class="hero-buttons">
+            <a class="btn" href="#restaurants">Order now <span aria-hidden="true">→</span></a>
+            <a class="text-link" href="#categories">Explore menu <span aria-hidden="true">↗</span></a>
+          </div>
+          <div class="hero-note"><span class="avatars" aria-hidden="true"><img src="images/avatar-sarah.svg" alt="" width="30" height="30"><img src="images/avatar-james.svg" alt="" width="30" height="30"><img src="images/avatar-priya.svg" alt="" width="30" height="30"></span><span><strong>1,200+</strong> happy food lovers</span></div>
+        </div>
+        <div class="hero-visual">
+          <img class="hero-image" src="images/hero.svg" alt="Plates of fresh curry, salad and burger served on a dark table" width="800" height="640">
+          <div class="floating-card delivery-card"><span class="delivery-icon">🛵</span><span><strong>Fast delivery</strong><small>Within 30 minutes</small></span></div>
+          <div class="floating-card rating-card"><span class="star">★</span><span><strong>4.9/5</strong><small>Customer rating</small></span></div>
+          <div class="hero-sticker">Yummy<br>every day!</div>
+        </div>
+      </div>
+      <div class="hero-shape"></div>
+    </section>
+
+    <section class="search-section container" aria-label="Find food">
+      <form class="search-box" action="#restaurants">
+        <div class="search-field">
+          <span class="field-icon" aria-hidden="true">📍</span>
+          <label for="location">Delivery location</label>
+          <input id="location" name="location" type="text" placeholder="Enter your area or city" required>
+        </div>
+        <div class="search-field category-field">
+          <span class="field-icon" aria-hidden="true">🍽️</span>
+          <label for="food-type">Food category</label>
+          <select id="food-type" name="category">
+            <option>All categories</option>
+            <option>Pizza</option>
+            <option>Burgers</option>
+            <option>Indian</option>
+            <option>Chinese</option>
+            <option>Desserts</option>
+          </select>
+        </div>
+        <button class="btn search-btn" type="submit">Find food <span aria-hidden="true">→</span></button>
+      </form>
+    </section>
+
+    <section class="section container" id="categories">
+      <div class="section-heading">
+        <div><span class="eyebrow">Explore our menu</span><h2>Browse by category</h2></div>
+        <a class="text-link" href="#restaurants">View all <span aria-hidden="true">→</span></a>
+      </div>
+      <div class="category-grid">
+        <a class="category-card" href="#restaurants"><span class="category-emoji">🍕</span><strong>Pizza</strong><small>12 places</small></a>
+        <a class="category-card" href="#restaurants"><span class="category-emoji">🍔</span><strong>Burgers</strong><small>18 places</small></a>
+        <a class="category-card" href="#restaurants"><span class="category-emoji">🍣</span><strong>Sushi</strong><small>08 places</small></a>
+        <a class="category-card" href="#restaurants"><span class="category-emoji">🍛</span><strong>Indian</strong><small>24 places</small></a>
+        <a class="category-card" href="#restaurants"><span class="category-emoji">🥡</span><strong>Chinese</strong><small>15 places</small></a>
+        <a class="category-card" href="#restaurants"><span class="category-emoji">🧁</span><strong>Desserts</strong><small>10 places</small></a>
+      </div>
+    </section>
+
+    <section class="section container" id="menu">
+      <div class="section-heading"><div><span class="eyebrow">Featured items</span><h2>Today’s popular dishes</h2><p class="section-subtitle">Filter by category and add your favourites to the cart.</p></div></div>
+      <div class="menu-tabs" role="group" aria-label="Filter menu by category">
+        <input type="radio" name="menu-filter" id="tab-all" class="tab-input" checked><label for="tab-all" class="tab-label">All</label><input type="radio" name="menu-filter" id="tab-pizza" class="tab-input"><label for="tab-pizza" class="tab-label">Pizza</label><input type="radio" name="menu-filter" id="tab-burgers" class="tab-input"><label for="tab-burgers" class="tab-label">Burgers</label><input type="radio" name="menu-filter" id="tab-indian" class="tab-input"><label for="tab-indian" class="tab-label">Indian</label><input type="radio" name="menu-filter" id="tab-sushi" class="tab-input"><label for="tab-sushi" class="tab-label">Sushi</label>
+        <div class="menu-grid">
+          <article class="menu-item" data-cat="pizza"><img src="images/pizza.svg" alt="Whole pizza topped with tomato and basil" loading="lazy" width="600" height="400"><div class="menu-body"><h3>Margherita Pizza</h3><p>Tomato, mozzarella and fresh basil</p><div class="menu-foot"><strong class="price">₹299</strong><button class="btn btn-small" type="button" aria-label="Add Margherita Pizza to cart">+ Add</button></div></div></article>
+          <article class="menu-item" data-cat="pizza"><img src="images/pizza.svg" alt="Pepperoni pizza with melted cheese" loading="lazy" width="600" height="400"><div class="menu-body"><h3>Pepperoni Feast</h3><p>Double pepperoni with extra cheese</p><div class="menu-foot"><strong class="price">₹399</strong><button class="btn btn-small" type="button" aria-label="Add Pepperoni Feast to cart">+ Add</button></div></div></article>
+          <article class="menu-item" data-cat="burgers"><img src="images/burger.svg" alt="Classic cheeseburger on a sesame bun" loading="lazy" width="600" height="400"><div class="menu-body"><h3>Classic Cheeseburger</h3><p>Juicy patty, cheddar and crisp lettuce</p><div class="menu-foot"><strong class="price">₹199</strong><button class="btn btn-small" type="button" aria-label="Add Classic Cheeseburger to cart">+ Add</button></div></div></article>
+          <article class="menu-item" data-cat="burgers"><img src="images/burger.svg" alt="Double patty burger with sauce" loading="lazy" width="600" height="400"><div class="menu-body"><h3>Double Smash Burger</h3><p>Two smashed patties with house sauce</p><div class="menu-foot"><strong class="price">₹279</strong><button class="btn btn-small" type="button" aria-label="Add Double Smash Burger to cart">+ Add</button></div></div></article>
+          <article class="menu-item" data-cat="indian"><img src="images/indian.svg" alt="Bowl of creamy butter chicken" loading="lazy" width="600" height="400"><div class="menu-body"><h3>Butter Chicken Bowl</h3><p>Creamy tomato gravy with naan</p><div class="menu-foot"><strong class="price">₹349</strong><button class="btn btn-small" type="button" aria-label="Add Butter Chicken Bowl to cart">+ Add</button></div></div></article>
+          <article class="menu-item" data-cat="sushi"><img src="images/sushi.svg" alt="Platter of eight sushi rolls" loading="lazy" width="600" height="400"><div class="menu-body"><h3>Dragon Roll Platter</h3><p>8 pieces with wasabi and ginger</p><div class="menu-foot"><strong class="price">₹449</strong><button class="btn btn-small" type="button" aria-label="Add Dragon Roll Platter to cart">+ Add</button></div></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section restaurants-section" id="restaurants">
+      <div class="container">
+        <div class="section-heading">
+          <div><span class="eyebrow">Handpicked for you</span><h2>Featured restaurants</h2><p class="section-subtitle">Great food from the best kitchens in your neighbourhood.</p></div>
+          <a class="text-link" href="#contact">Explore restaurants <span aria-hidden="true">→</span></a>
+        </div>
+        <div class="restaurant-grid">
+          <article class="restaurant-card">
+            <div class="restaurant-photo"><img src="images/pizza.svg" alt="Whole pepperoni pizza with basil" loading="lazy" width="600" height="400"><span class="photo-tag">Popular</span></div>
+            <div class="restaurant-info"><div class="restaurant-title"><h3>Pizza Palace</h3><span class="rating">★ 4.8</span></div><p>Italian • Pizza • Fast food</p><div class="card-meta"><span>🕒 25–30 min</span><span>₹49 delivery</span></div></div>
+          </article>
+          <article class="restaurant-card">
+            <div class="restaurant-photo"><img src="images/burger.svg" alt="Stacked cheeseburger with lettuce and patty" loading="lazy" width="600" height="400"><span class="photo-tag">Best seller</span></div>
+            <div class="restaurant-info"><div class="restaurant-title"><h3>Burger Hub</h3><span class="rating">★ 4.7</span></div><p>Burgers • American • Snacks</p><div class="card-meta"><span>🕒 20–25 min</span><span>₹29 delivery</span></div></div>
+          </article>
+          <article class="restaurant-card">
+            <div class="restaurant-photo"><img src="images/indian.svg" alt="Bowl of North Indian curry with garnish" loading="lazy" width="600" height="400"></div>
+            <div class="restaurant-info"><div class="restaurant-title"><h3>Spice Route</h3><span class="rating">★ 4.9</span></div><p>North Indian • Curry • Biryani</p><div class="card-meta"><span>🕒 30–35 min</span><span>Free delivery</span></div></div>
+          </article>
+          <article class="restaurant-card">
+            <div class="restaurant-photo"><img src="images/sushi.svg" alt="Assorted sushi rolls and nigiri" loading="lazy" width="600" height="400"></div>
+            <div class="restaurant-info"><div class="restaurant-title"><h3>Sushi World</h3><span class="rating">★ 4.6</span></div><p>Japanese • Sushi • Asian</p><div class="card-meta"><span>🕒 35–40 min</span><span>₹39 delivery</span></div></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container" id="offers">
+      <div class="offer-banner">
+        <div><span class="eyebrow light-eyebrow">A little treat for you</span><h2>Good food tastes<br>better with a deal.</h2><p>Enjoy special savings on your next order.</p><a class="btn btn-white" href="#restaurants">Order & save <span aria-hidden="true">→</span></a></div>
+        <div class="offer-art" aria-hidden="true"><span>30%</span><small>OFF</small><i>🍟</i></div>
+      </div>
+      <div class="offer-grid">
+        <article class="offer-card"><span class="offer-icon">🎉</span><div><h3>First order treat</h3><p>Get 30% off on your first order.</p></div></article>
+        <article class="offer-card"><span class="offer-icon">🛵</span><div><h3>Free delivery</h3><p>Free delivery on orders above ₹299.</p></div></article>
+        <article class="offer-card"><span class="offer-icon">🍔</span><div><h3>Friday favourite</h3><p>Buy 1 burger and get 1 free every Friday.</p></div></article>
+      </div>
+    </section>
+
+    <section class="section reviews-section" id="reviews">
+      <div class="container">
+        <div class="section-heading centered-heading"><div><span class="eyebrow">Kind words</span><h2>What our customers say</h2><p class="section-subtitle">Good food and great experiences make us smile.</p></div></div>
+        <div class="review-grid">
+          <article class="review-card"><div class="review-person"><img class="person-avatar" src="images/avatar-sarah.svg" alt="Portrait of Sarah" width="42" height="42"><div><h3>Sarah M.</h3><small>Regular customer</small></div></div><div class="review-stars">★★★★★</div><p>“Foodie makes ordering food so easy. The delivery is always on time and the food is hot!”</p></article>
+          <article class="review-card"><div class="review-person"><img class="person-avatar" src="images/avatar-james.svg" alt="Portrait of James" width="42" height="42"><div><h3>James T.</h3><small>Food explorer</small></div></div><div class="review-stars">★★★★★</div><p>“Great selection of restaurants and amazing offers. I have discovered so many new favourites.”</p></article>
+          <article class="review-card"><div class="review-person"><img class="person-avatar" src="images/avatar-priya.svg" alt="Portrait of Priya" width="42" height="42"><div><h3>Priya S.</h3><small>Happy customer</small></div></div><div class="review-stars">★★★★★</div><p>“The app-style website is simple to use and the customer support is really helpful. Love Foodie!”</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container faq-section" id="faq">
+      <div class="faq-layout">
+        <div class="faq-list">
+          <span class="eyebrow">Good to know</span><h2>Frequently asked questions</h2>
+          <details open><summary>How fast is delivery?</summary><p>Most orders arrive within 30 minutes, depending on the restaurant and your distance.</p></details>
+          <details><summary>Can I track my order?</summary><p>Yes. Live order status is shown from the moment the restaurant accepts your order.</p></details>
+          <details><summary>Which payment methods are accepted?</summary><p>Cards, UPI, net banking and cash on delivery are all supported.</p></details>
+        </div>
+        <aside class="app-promo" aria-labelledby="app-title">
+          <span class="eyebrow light-eyebrow">Get the app</span>
+          <h2 id="app-title">Order faster on your phone</h2>
+          <ul class="check-list"><li>Exclusive app-only deals</li><li>Live delivery tracking</li><li>Save favourite meals</li></ul>
+          <div class="store-buttons"><a class="btn btn-white" href="#contact">App Store</a><a class="btn btn-white" href="#contact">Google Play</a></div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section container contact-section" id="contact">
+      <div class="contact-copy"><span class="eyebrow">Stay connected</span><h2>Questions? Partner with us or sign up.</h2><p>Send us a message about orders, restaurant partnerships or delivery support. We reply within one working day.</p>
+        <ul class="contact-list"><li>📧 hello@foodie.example</li><li>📞 +91 98765 43210</li><li>🕒 Open Monday – Sunday</li></ul></div>
+      <form class="contact-form" action="#" method="get">
+        <div class="form-row">
+          <div class="form-group"><label for="name">Full name</label><input id="name" name="name" type="text" placeholder="Your name" autocomplete="name" required></div>
+          <div class="form-group"><label for="email">Email address</label><input id="email" name="email" type="email" placeholder="name@example.com" autocomplete="email" required></div>
+        </div>
+        <div class="form-group"><label for="topic">I’m contacting about</label><select id="topic" name="topic"><option>Order support</option><option>Restaurant partnership</option><option>Delivery partner sign-up</option><option>Feedback</option></select></div>
+        <div class="form-group"><label for="message">Message</label><textarea id="message" name="message" rows="4" placeholder="How can we help?" required></textarea></div>
+        <div class="form-check"><input id="updates" name="updates" type="checkbox"><label for="updates">Send me offers and restaurant updates</label></div>
+        <button class="btn" type="submit">Send message</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand"><a class="brand footer-logo" href="#home"><img class="brand-logo" src="images/logo.svg" alt="" width="34" height="34"> foodie<span class="brand-dot">.</span></a><p>Making every meal a little more special. Fresh food, friendly service, delivered with love.</p><div class="social-links"><a href="#contact" aria-label="Foodie on Instagram"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg></a><a href="#contact" aria-label="Foodie on Facebook"><svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M14 8V6.5c0-.7.3-1 1.1-1H17V2h-2.6C11.5 2 10 3.7 10 6.2V8H7.5v3.5H10V22h4V11.5h2.7L17 8z"/></svg></a><a href="#contact" aria-label="Foodie on X"><svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M18.2 2h3.3l-7.2 8.3L22.8 22h-6.6l-5.2-6.8L5 22H1.7l7.7-8.8L1.3 2H8l4.7 6.2zm-1.2 18h1.8L7.1 3.9H5.1z"/></svg></a></div></div>
+      <div><h3>Explore</h3><ul><li><a href="#categories">Categories</a></li><li><a href="#restaurants">Restaurants</a></li><li><a href="#menu">Menu</a></li><li><a href="#offers">Special offers</a></li></ul></div>
+      <div><h3>Help</h3><ul><li><a href="#contact">Contact us</a></li><li><a href="#faq">FAQs</a></li><li><a href="#contact">Delivery support</a></li></ul></div>
+      <div><h3>Contact</h3><ul><li>hello@foodie.example</li><li>+91 98765 43210</li><li>Monday – Sunday</li></ul></div>
+    </div>
+    <div class="container footer-bottom"><span>© 2026 Foodie. All rights reserved.</span><span>Made with <span class="heart">♥</span> for food lovers</span></div>
+  </footer>
+</body>
+</html>
